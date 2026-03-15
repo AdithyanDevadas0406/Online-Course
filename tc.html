@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Course Page</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <nav class="navbar navbar-expand-lg bg-dark d-flex">
+  <div class="container-fluid">
+    <a class="navbar-brand text-primary" href="#">Udemy</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item">
+          <a class="nav-link active text-white" aria-current="page" href="home.html">Home</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="course.html">Courses</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-white" href="contact.html">Contact</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+
+<div class="course-header">
+    <div class="container- fluid relative bg-primary p-4">
+        <div class="row">
+            <div class="col-lg-8">
+                <h1 class="fw-bold mb-3">The Theory of Computation Course 2026:</h1>
+                <p class="fs-5 mb-4">Complete Theory of Computation Training:</p>
+            </div>
+
+            <div class="col-lg-4 d-none d-lg-block">
+                <img src="tc(3).jpg" class="img-fluid rounded" alt="AI and Machine Learning">
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="learning-box">
+            <h2 class="learning-title">What you'll learn</h2>
+        
+        <div class="row">
+            <div class="col-md-6">
+                <div class="learning-item">
+                    <span class="check-icon">✓</span>
+                    <span>Understand Finite Automata (DFA and NFA) and their role in pattern matching and lexical analysis.</span>
+                </div>
+                <div class="learning-item">
+                    <span class="check-icon">✓</span>
+                    <span>Master Regular Expressions and their equivalence to Regular Languages.</span>
+                </div>
+                <div class="learning-item">
+                    <span class="check-icon">✓</span>
+                    <span>Design Context-Free Grammars (CFG) and Pushdown Automata (PDA) for language parsing.</span>
+                </div>
+                <div class="learning-item">
+                    <span class="check-icon">✓</span>
+                    <span>Implement the Pumping Lemma to prove the non-regularity of complex languages.</span>
+                </div>
+                <div class="learning-item">
+                    <span class="check-icon">✓</span>
+                    <span>Explore Turing Machines as the fundamental model of universal computation.</span>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="learning-item">
+                    <span class="check-icon">✓</span>
+                    <span>Master the Chomsky Hierarchy to classify languages based on their computational power.</span>
+                </div>
+                <div class="learning-item">
+                    <span class="check-icon">✓</span>
+                    <span>Analyze Decidability and the Halting Problem to understand the limits of what computers can solve.</span>
+                </div>
+                <div class="learning-item">
+                    <span class="check-icon">✓</span>
+                    <span>Grasp Computational Complexity classes, focusing on the relationship between P, NP, and NP-Complete.</span>
+                </div>
+                <div class="learning-item">
+                    <span class="check-icon">✓</span>
+                    <span>Learn about Recursive and Recursively Enumerable languages and their properties.</span>
+                </div>
+                <div class="learning-item">
+                    <span class="check-icon">✓</span>
+                    <span>Deepen your logical reasoning skills by constructing formal mathematical proofs for machine behavior.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<section class="dsa-section">
+    <div class="container">
+        <h2 class="section-title">Theory of Computation </h2>
+        
+        <div class="row g-4">
+           <div class="col-lg-7">
+                <div class="accent-line"></div>
+                <h2 class="toc-title">Theory of Computation</h2>
+                <div class="lead-text">
+                    <p>
+                        Theory of Computation is a fundamental area of computer science that studies how problems can be solved using <span class="highlight-blue">computational models</span>. It explores the capabilities and limitations of what computers can solve.
+                    </p>
+                    <p>
+                        By using mathematical models such as <strong>finite automata, pushdown automata, and Turing machines</strong>, this field helps in analyzing algorithm efficiency and the feasibility of computation.
+                    </p>
+                    <p>
+                        These concepts are the backbone for designing compilers, understanding programming languages, and grasping the <strong>theoretical foundations</strong> of modern computing.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-lg-5">
+                <div class="automata-card">
+                    <h4 class="fw-bold mb-3">Computational Hierarchy</h4>
+                    <p class="text-muted small">The Chomsky Hierarchy classifies languages and the machines that recognize them:</p>
+                    
+                    <div class="mb-3">
+                        <small class="fw-bold text-uppercase text-primary">Type 3: Regular</small>
+                        <div class="ps-2 border-start">Recognized by Finite Automata (DFA/NFA).</div>
+                    </div>
+                    
+                    
+                    <div class="mb-3">
+                        <small class="fw-bold text-uppercase text-primary">Type 2: Context-Free</small>
+                        <div class="ps-2 border-start">Recognized by Pushdown Automata (PDA).</div>
+                    </div>
+                    
+                    
+                    <div class="mb-3">
+                        <small class="fw-bold text-uppercase text-primary">Type 0: Unrestricted</small>
+                        <div class="ps-2 border-start">Recognized by Turing Machines.</div>
+                    </div>
+                    
+                    
+                    <p class="mt-4 mb-0 small italic border-top pt-2">
+                        "If it can be computed, it can be modeled."
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>    
+</body>
+</html>
